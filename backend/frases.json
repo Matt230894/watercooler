@@ -1,0 +1,75 @@
+{
+  "_ayuda": {
+    "exito": "On-turn refill confirmed. Vars: {nombre}, {apodo}",
+    "rescate": "Off-turn rescue refill. Vars: {nombre}, {apodo}, {turno_actual}",
+    "shame": "Wall of shame after SHAME_MIN_HORAS (default 2h) since cooler marked empty. Vars: {nombre}, {apodo}, {horas}",
+    "shame_critical": "Escalated shame after TURNO_TIMEOUT_HORAS (default 48h). Vars: {nombre}, {apodo}, {horas}",
+    "denuncia": "Public report submitted. Vars: {nombre}, {apodo}, {horas}",
+    "ciclo": "New rotation round. Var: {n}",
+    "error_pin": "Wrong PIN",
+    "banner": "Dashboard banner. Var: {nombre}",
+    "badge": "Achievement unlocked. Key = badge type"
+  },
+  "exito": [
+    "Nice work, {apodo}! Fresh cooler, happy team.",
+    "{nombre} handled it. Hydration restored.",
+    "Cooler refilled. The office can breathe again.",
+    "The dispenser was thirsty. Not anymore.",
+    "{apodo} showed up when it counted.",
+    "Refill logged. +10 to office morale.",
+    "New bottle in place. Back to pretending we drink enough water.",
+    "Another day, another gallon saved from empty."
+  ],
+  "rescate": [
+    "Not your turn, but the cooler doesn't wait.",
+    "{apodo} made a rescue. {turno_actual} still owes the official turn.",
+    "Emergency refill by {nombre}. Hero mode: unofficial.",
+    "Rescue logged. {turno_actual} keeps the pending turn.",
+    "{nombre} stepped in. The rotation remembers.",
+    "Off-turn save. Points for initiative, not for dodging next time."
+  ],
+  "shame": [
+    "The cooler misses you, {apodo}. It's been {horas}h.",
+    "{nombre} has had the turn for {horas}h. Still dry.",
+    "Empty cooler alert. {apodo}, your move.",
+    "The team is thirsty and the rotation is stuck on {nombre}.",
+    "{apodo}, the bottle isn't going to change itself.",
+    "{horas}h since empty was marked. Just saying."
+  ],
+  "shame_critical": [
+    "{horas}h on the clock and still no refill, {apodo}.",
+    "{nombre}, the cooler has entered witness protection.",
+    "At this point the plants are filing a complaint, {apodo}."
+  ],
+  "ciclo": [
+    "New rotation order. May the odds be ever in your favor.",
+    "Round {n}. Shuffle complete.",
+    "Fresh queue. Someone's luck just changed."
+  ],
+  "error_pin": [
+    "Wrong PIN. Try again.",
+    "That's not your code.",
+    "PIN rejected. No refill for impostors."
+  ],
+  "banner": [
+    "Time to refill? Check who's on duty.",
+    "Today it's {nombre}. Everyone else: moral support only.",
+    "Stay hydrated. Or shame will find you.",
+    "Empty cooler = override cooldown. Full cooler = patience."
+  ],
+  "badge": {
+    "primera_gota": "First refill logged. Welcome to the rotation.",
+    "racha_3": "Three in a row. Are you the unofficial cooler captain?",
+    "rey_bidon": "100+ points. Cooler royalty.",
+    "salvador": "Five rescues. The team's backup plan.",
+    "leyenda_estero": "20 refills. Office legend status.",
+    "mulero": "Three missed turns. The rotation remembers.",
+    "changui": "Three rescues. Always covering for someone."
+  },
+  "denuncia": [
+    "Anonymous report: {apodo} is dodging the cooler duty.",
+    "Someone flagged {nombre} for an empty bottle.",
+    "Cooler alert: {apodo} is on the wall of shame watchlist.",
+    "Citizen report: still empty, still {nombre}'s turn."
+  ]
+}

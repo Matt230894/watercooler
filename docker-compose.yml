@@ -1,0 +1,41 @@
+﻿services:
+  backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    container_name: watercooler-backend
+    env_file:
+      - ./backend/.env
+    environment:
+      DATABASE_URL: sqlite+aiosqlite:///./data/watercooler.db
+      UPLOAD_DIR: uploads
+      TELEGRAM_POLLING: "true"
+    volumes:
+      - watercooler-db:/app/data
+      - watercooler-uploads:/app/uploads
+      - ./backend/frases.json:/app/frases.json
+    ports:
+      - "8000:8000"
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "curl", "-fsS", "http://127.0.0.1:8000/health"]
+      interval: 15s
+      timeout: 5s
+      retries: 5
+      start_period: 25s
+
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+    container_name: watercooler-frontend
+    ports:
+      - "5173:80"
+    depends_on:
+      backend:
+        condition: service_healthy
+    restart: unless-stopped
+
+volumes:
+  watercooler-db:
+  watercooler-uploads:

@@ -1,0 +1,12 @@
+.venv
+__pycache__
+*.pyc
+*.pyo
+.env
+.env.*
+!.env.example
+watercooler.db
+uploads/*
+!uploads/.gitkeep
+check_telegram.py
+seed_demo.py
